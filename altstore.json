@@ -8,7 +8,7 @@
   "featuredApps": [
     "com.mexelrobi.Respringer",
     "com.mexelrobi.BracketBound",
-    "com.mexelrobi.CacheCleaner"
+    "com.mexelrobi.WebShortcuts"
   ],
   "headerURL": "https://mexelrobi.github.io/MexelRobi-Store/StoreHeader.png",
   "apps": [
@@ -38,7 +38,33 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      },
+      }
+    },
+    {
+      "name": "WebShortcuts",
+      "bundleIdentifier": "com.mexelrobi.WebShortcuts",
+      "developerName": "MexeRobi",
+      "subtitle": "Like Shortcuts but for the web.",
+      "localizedDescription": "This app can run any javascript code from the web. It is like Shortcuts but for the web.",
+      "iconURL": "https://mexelrobi.github.io/MexelRobi-Store/AppIcons/WebShortcuts.png",
+      "tintColor": "#808080",
+      "category": "lifestyle",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-09-23T17:00:00+02:00",
+          "localizedDescription": "Initial Release",
+          "downloadURL": "https://mexelrobi.github.io/MexelRobi-Store/Apps/WebShortcuts/1.0/WebShortcuts.ipa",
+          "size": 5686772,
+          "buildVersion": null,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     },
     {
       "name": "C-Space-Object",
@@ -64,7 +90,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      },
+      }
     },
     {
       "name": "Respringer",
@@ -128,7 +154,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      },
+      }
     },
     {
       "name": "CacheCleaner",
@@ -163,7 +189,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      },
+      }
     },
     {
       "name": "BracketBound",
@@ -198,7 +224,7 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      },
+      }
     }
   ],
   "news": []
