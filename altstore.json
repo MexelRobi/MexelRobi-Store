@@ -6,12 +6,38 @@
   "website": "https://mexelrobi.github.io/MexelRobi-Store",
   "tintColor": "#000000",
   "featuredApps": [
+    "com.mexelrobi.SosliBrowser",
     "com.mexelrobi.Respringer",
-    "com.mexelrobi.BracketBound",
-    "com.mexelrobi.WebShortcuts"
+    "com.mexelrobi.BracketBound"
   ],
   "headerURL": "https://mexelrobi.github.io/MexelRobi-Store/StoreHeader.png",
   "apps": [
+    {
+      "name": "SosliBrowser",
+      "bundleIdentifier": "com.mexelrobi.SosliBrowser",
+      "developerName": "MexeRobi",
+      "subtitle": "File Browser powered by sandbox escapes",
+      "localizedDescription": "SosliBrowser is a file browser that leverages sandbox escapes to access files.",
+      "iconURL": "https://mexelrobi.github.io/MexelRobi-Store/AppIcons/SosliBrowser.png",
+      "tintColor": "#faf9e8",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-22T00:10:00+02:00",
+          "localizedDescription": "first release",
+          "downloadURL": "https://github.com/MexelRobi/SosliBrowser/releases/download/1.0/SosliBrowser.ipa",
+          "size": 5988955,
+          "buildVersion": null,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
     {
       "name": "BreakBox",
       "bundleIdentifier": "com.mexelrobi.BreakBox",
