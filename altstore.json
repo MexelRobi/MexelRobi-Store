@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1",
+          "date": "2026-12-22T01:50:00+02:00",
+          "localizedDescription": "added App-Sandbox itself to quick roots section",
+          "downloadURL": "https://github.com/MexelRobi/SosliBrowser/releases/download/1.1/SosliBrowser.ipa",
+          "size": 5988955,
+          "buildVersion": null,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.0",
           "date": "2026-12-22T00:10:00+02:00",
           "localizedDescription": "first release",
