@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.3",
+          "date": "2026-12-23T16:35:00+01:00",
+          "localizedDescription": "hotd0g sandbox-escape vector (iOS 15.0 - 27.3 RC) for Containers, Media and Library, plus the Siri entitlement required to sign it. Note: hotd0g needs com.apple.developer.siri in your provisioning profile - a free Apple ID cannot carry it, the other vectors keep working without it.",
+          "downloadURL": "https://github.com/MexelRobi/SosliBrowser/releases/download/1.3/SosliBrowser.ipa",
+          "size": 6450014,
+          "buildVersion": null,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.2",
           "date": "2026-12-23T13:28:00+02:00",
           "localizedDescription": "Cache Cleaner & fixes",
