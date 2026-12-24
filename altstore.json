@@ -24,6 +24,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4",
+          "date": "2026-12-24T13:59:00+01:00",
+          "localizedDescription": "geod sandbox-escape vector (iOS 26.0 - 27.0) for the MobileGestalt cache directory, plus recursive scan, ZIP export, magic-byte inspector, SQLite/text/hex editors and cache cleaner. Note: geod issues no sandbox token on 26.5, 26.5.2 and 26.6 - the other vectors keep working there.",
+          "downloadURL": "https://github.com/MexelRobi/SosliBrowser/releases/download/1.4/SosliBrowser.ipa",
+          "size": 7254333,
+          "buildVersion": null,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.3",
           "date": "2026-12-23T16:35:00+01:00",
           "localizedDescription": "hotd0g sandbox-escape vector (iOS 15.0 - 27.3 RC) for Containers, Media and Library, plus the Siri entitlement required to sign it. Note: hotd0g needs com.apple.developer.siri in your provisioning profile - a free Apple ID cannot carry it, the other vectors keep working without it.",
